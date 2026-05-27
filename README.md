@@ -2,10 +2,6 @@
 ## Plateforme Interactive de Quiz — ENSPM
 
 > **Travaux Pratiques Évalués — Ingénierie Front-End Avancée**
-> Enseignant : MANAODA DEUHWE Yves Hermann | Niveau 3
-
----
-
 ## 📁 Structure du projet
 
 ```
@@ -89,27 +85,5 @@ npm run dev
   - `useMemo(() => calcul..., [score, total])`
   - Bouton de thème clair/sombre démontre l'absence de recalcul (vérifiable en console)
 
----
 
-## 🎨 Design
 
-Thème **Racing / Compétition** :
-- Palette sombre (noir profond + rouge vif + or)
-- Typographie : Barlow Condensed (titres) + Rajdhani (corps)
-- Chronomètre pulsant en rouge quand ≤ 10 secondes
-- Feedback visuel immédiat sur les réponses (vert/rouge)
-- Responsive mobile
-
----
-
-## 📝 Technologies
-
-| Technologie | Version | Usage |
-|---|---|---|
-| React | 18.x | UI Components |
-| React Router DOM | 6.x | Routing SPA |
-| Vite | 5.x | Build tool |
-
----
-
-*Réalisé dans le cadre du TD PolyQuiz — ENSPM 2025-2026*
