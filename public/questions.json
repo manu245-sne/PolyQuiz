@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "categorie": "Formule 1",
+    "libelle": "Quel pilote détient le record du plus grand nombre de titres mondiaux de Formule 1 ?",
+    "options": ["Ayrton Senna", "Michael Schumacher", "Lewis Hamilton", "Sebastian Vettel"],
+    "bonne_reponse": "Lewis Hamilton"
+  },
+  {
+    "id": 2,
+    "categorie": "Formule 1",
+    "libelle": "Sur quel circuit se déroule le Grand Prix de Monaco ?",
+    "options": ["Circuit de Catalunya", "Circuit de Monte-Carlo", "Circuit de Silverstone", "Autodromo di Monza"],
+    "bonne_reponse": "Circuit de Monte-Carlo"
+  },
+  {
+    "id": 3,
+    "categorie": "MotoGP",
+    "libelle": "Quel constructeur a remporté le plus de titres constructeurs en MotoGP ?",
+    "options": ["Ducati", "Yamaha", "Honda", "Suzuki"],
+    "bonne_reponse": "Honda"
+  },
+  {
+    "id": 4,
+    "categorie": "MotoGP",
+    "libelle": "Valentino Rossi a remporté combien de titres mondiaux MotoGP (500cc + MotoGP) ?",
+    "options": ["7", "8", "9", "10"],
+    "bonne_reponse": "9"
+  },
+  {
+    "id": 5,
+    "categorie": "NBA",
+    "libelle": "Quelle équipe NBA a remporté le plus de titres de championnat ?",
+    "options": ["Los Angeles Lakers", "Chicago Bulls", "Boston Celtics", "Golden State Warriors"],
+    "bonne_reponse": "Boston Celtics"
+  },
+  {
+    "id": 6,
+    "categorie": "NBA",
+    "libelle": "Quel joueur NBA est surnommé 'The Black Mamba' ?",
+    "options": ["LeBron James", "Michael Jordan", "Kobe Bryant", "Kevin Durant"],
+    "bonne_reponse": "Kobe Bryant"
+  },
+  {
+    "id": 7,
+    "categorie": "Manga/Anime",
+    "libelle": "Quel est le vrai nom du personnage connu sous le nom de 'Kira' dans Death Note ?",
+    "options": ["Ryuk", "L Lawliet", "Light Yagami", "Mello"],
+    "bonne_reponse": "Light Yagami"
+  },
+  {
+    "id": 8,
+    "categorie": "Manga/Anime",
+    "libelle": "Dans quel manga apparaît pour la première fois le personnage 'Naruto Uzumaki' ?",
+    "options": ["One Piece", "Bleach", "Dragon Ball", "Naruto"],
+    "bonne_reponse": "Naruto"
+  },
+  {
+    "id": 9,
+    "categorie": "Manga/Anime",
+    "libelle": "Quel studio a produit l'anime 'Spirited Away' (Le Voyage de Chihiro) ?",
+    "options": ["Toei Animation", "Madhouse", "Studio Ghibli", "Gainax"],
+    "bonne_reponse": "Studio Ghibli"
+  },
+  {
+    "id": 10,
+    "categorie": "Formule 1",
+    "libelle": "Combien de points rapporte une victoire en Formule 1 depuis 2010 ?",
+    "options": ["10", "15", "25", "30"],
+    "bonne_reponse": "25"
+  }
+]
